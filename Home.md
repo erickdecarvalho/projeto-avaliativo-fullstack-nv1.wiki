@@ -1,12 +1,19 @@
 # Regras de Negócio e Validações
 
+## Frontend
+
+- [ ] Criar Dashbord que mostra quantidade de veículos: [alugados. disponiveis, em manutencao. total veiculos da loja]
+- [ ] Criar Menu no frontend com: [Dashboard, Gerenciamento de carros, Reservas de Carros, Gerenciamento clientes]
+### backend
+
+- Fazer o count no Banco de dados para o Dashboard
+
 ## Regras de Disponibilidade
 
 - [ ] Implementar lógica para verificar se o veículo está disponível.
 - [ ] Atualizar status de veículo para "disponível" após devolução.
 - [ ] Implementar validação para bloquear aluguel de veículos indisponíveis.
 - [ ] Adicionar regra para marcar veículo como "indisponível" durante a manutenção.
-- [ ] Notificar usuários sobre a disponibilidade de veículos reservados.
 - [ ] Implementar lógica para listar apenas veículos disponíveis.
 
 ## Regras de Aluguel
@@ -23,7 +30,7 @@
 
 - [ ] Validar CPF/CNPJ do cliente ao cadastrar novo cliente.
 - [ ] Implementar validação de campos obrigatórios no cadastro de veículos.
-- [ ] Adicionar validação para impedir cadastro de veículos duplicados.
+- [ ] Adicionar validação para impedir cadastro de veículos duplicados (placa).
 - [ ] Validar e-mail e telefone do cliente no cadastro.
 - [ ] Implementar validação para garantir que o ano do veículo seja válido.
 
@@ -31,7 +38,6 @@
 
 - [ ] Tratar exceção de veículo não encontrado ao tentar alugar.
 - [ ] Implementar exceção para veículo já alugado por outro cliente.
-- [ ] Tratar exceção de cliente com pendências financeiras.
 - [ ] Implementar exceção para bloqueio de veículos em manutenção.
 - [ ] Tratar exceção de falha ao atualizar status do veículo.
 
@@ -40,7 +46,3 @@
 - [ ] Buscar veículos por modelo, marca e outros atributos.
 - [ ] Implementar filtro para listar veículos por status (disponível, alugado, manutenção).
 - [ ] Adicionar busca por veículos com base em múltiplos critérios (ano, cor, tipo).
-- [ ] Implementar sistema de relatórios de veículos alugados.
-- [ ] Adicionar funcionalidade para agendamento de manutenção.
-- [ ] Implementar busca de veículos próximos de uma localização específica.
-- [ ] Integrar sistema de notificações para eventos importantes (manutenção, retorno de aluguel).
